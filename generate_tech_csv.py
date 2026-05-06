@@ -4,7 +4,7 @@ import re
 import time
 import math
 
-API_KEY = "aa12e3c5"
+API_KEY = "your_omdb_api_key"
 
 technicians = [
     {"Name": "Roger Deakins", "Role": "Cinematographer", "Industry": "Hollywood", "Exp": 40, "Projects": ["1917", "Skyfall", "Sicario"], "Style": "Natural lighting, Silhouettes, High contrast", "Region": "Global"},
